@@ -1,5 +1,5 @@
-Welcome to the SomeDocs wiki!
+This is a collection of documentation for various purposes.
 
-![](https://github.com/GazeCoin/SomeDocs/blob/master/images/MyEtherWallet-Home-20171114-031457.png)
+See:
 
-[[https://github.com/GazeCoin/SomeDocs/blob/master/images/MyEtherWallet-Home-20171114-031457.png]]
+* [Onboarding Users With MyEtherWallet](https://github.com/GazeCoin/SomeDocs/wiki/Onboarding-Users-With-MyEtherWallet)
